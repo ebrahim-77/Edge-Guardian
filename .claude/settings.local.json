@@ -1,0 +1,8 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(find /Users/dev/workspace-b580cf86 -type f -not -path '*/node_modules/*' -not -path '*/.git/*' | head -100)",
+      "Read(//Users/dev/**)"
+    ]
+  }
+}
