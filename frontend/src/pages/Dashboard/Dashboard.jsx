@@ -1,8 +1,6 @@
 import { motion } from "framer-motion";
-import { CalendarClock } from "lucide-react";
 
 import StatusCard from "@/components/StatusCard/StatusCard";
-import ThreatStatus from "@/components/ThreatStatus/ThreatStatus";
 import LiveTrafficChart from "@/components/Charts/LiveTrafficChart";
 import DeviceCard from "@/components/DeviceCard/DeviceCard";
 import CurrentDetection from "@/components/CurrentDetection/CurrentDetection";
@@ -15,7 +13,6 @@ import AlarmStatus from "@/components/AlarmStatus/AlarmStatus";
 import LiveAlerts from "@/components/LiveAlerts/LiveAlerts";
 import { Card, CardHeader, CardTitle, CardDescription, CardContent } from "@/components/ui/card";
 import { MonitorSmartphone } from "lucide-react";
-import { useClock } from "@/hooks/useClock";
 import { stats, devices } from "@/data/dummyData";
 
 const container = {
@@ -28,27 +25,12 @@ const item = {
 };
 
 function DashboardHeader() {
-  const now = useClock();
-  const dateStr = now.toLocaleDateString(undefined, {
-    weekday: "short", year: "numeric", month: "short", day: "numeric",
-  });
-  const timeStr = now.toLocaleTimeString(undefined, { hour12: false });
-
   return (
-    <div className="flex flex-col justify-between gap-4 sm:flex-row sm:items-center">
-      <div className="space-y-1">
-        <h1 className="text-2xl font-semibold tracking-tight text-foreground">Dashboard</h1>
-        <p className="text-sm text-muted-foreground">
-          Real-time overview of your IoMT network security.
-        </p>
-      </div>
-      <div className="flex items-center gap-2 rounded-lg border border-border bg-card/60 px-3 py-2 backdrop-blur-md">
-        <CalendarClock className="size-4 text-primary" />
-        <div className="leading-tight">
-          <p className="text-sm font-medium text-foreground">{dateStr}</p>
-          <p className="font-mono text-xs text-muted-foreground tabular-nums">{timeStr}</p>
-        </div>
-      </div>
+    <div className="space-y-1">
+      <h1 className="text-2xl font-semibold tracking-tight text-foreground">Dashboard</h1>
+      <p className="text-sm text-muted-foreground">
+        Real-time overview of your IoMT network security.
+      </p>
     </div>
   );
 }
@@ -76,10 +58,7 @@ export default function Dashboard() {
       {/* 1. Header */}
       <DashboardHeader />
 
-      {/* 2. Current Threat Status */}
-      <ThreatStatus />
-
-      {/* 3. System Status cards */}
+      {/* 2. System Status cards */}
       <motion.div
         variants={container}
         initial="hidden"
