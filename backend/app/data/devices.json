@@ -1,0 +1,62 @@
+[
+  {
+    "id": "dev-001",
+    "name": "Infusion Pump A3",
+    "ip_address": "10.0.14.21",
+    "mac_address": "B4:E6:2D:1A:9F:03",
+    "device_type": "infusion_pump",
+    "status": "online",
+    "last_seen": "2026-08-01T09:41:12Z",
+    "risk_score": 12.5
+  },
+  {
+    "id": "dev-002",
+    "name": "Patient Monitor ICU-7",
+    "ip_address": "10.0.14.34",
+    "mac_address": "A0:1B:29:CE:44:78",
+    "device_type": "patient_monitor",
+    "status": "online",
+    "last_seen": "2026-08-01T09:42:03Z",
+    "risk_score": 8.0
+  },
+  {
+    "id": "dev-003",
+    "name": "MRI Console",
+    "ip_address": "10.0.14.50",
+    "mac_address": "3C:52:82:0B:D1:6A",
+    "device_type": "imaging",
+    "status": "online",
+    "last_seen": "2026-08-01T09:40:55Z",
+    "risk_score": 22.7
+  },
+  {
+    "id": "dev-004",
+    "name": "Ventilator V-12",
+    "ip_address": "10.0.14.61",
+    "mac_address": "F8:1A:67:22:9C:10",
+    "device_type": "ventilator",
+    "status": "quarantined",
+    "last_seen": "2026-08-01T09:15:47Z",
+    "risk_score": 84.3
+  },
+  {
+    "id": "dev-005",
+    "name": "Nurse Station PC",
+    "ip_address": "10.0.14.7",
+    "mac_address": "D4:BE:D9:33:05:AA",
+    "device_type": "workstation",
+    "status": "online",
+    "last_seen": "2026-08-01T09:42:10Z",
+    "risk_score": 5.4
+  },
+  {
+    "id": "dev-006",
+    "name": "Legacy Glucose Analyzer",
+    "ip_address": "10.0.14.88",
+    "mac_address": "00:1E:C2:47:B3:5D",
+    "device_type": "lab_analyzer",
+    "status": "offline",
+    "last_seen": "2026-07-31T22:03:19Z",
+    "risk_score": 41.9
+  }
+]

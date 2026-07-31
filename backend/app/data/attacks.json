@@ -1,0 +1,50 @@
+[
+  {
+    "id": "atk-5001",
+    "attack_type": "DDoS",
+    "confidence": 0.97,
+    "source_ip": "185.220.101.44",
+    "target_ip": "10.0.14.61",
+    "protocol": "UDP",
+    "severity": "critical",
+    "timestamp": "2026-08-01T09:15:40Z",
+    "blocked": true,
+    "device_id": "dev-004"
+  },
+  {
+    "id": "atk-5002",
+    "attack_type": "MITM",
+    "confidence": 0.81,
+    "source_ip": "10.0.14.7",
+    "target_ip": "10.0.14.50",
+    "protocol": "TCP",
+    "severity": "high",
+    "timestamp": "2026-08-01T08:52:20Z",
+    "blocked": true,
+    "device_id": "dev-003"
+  },
+  {
+    "id": "atk-5003",
+    "attack_type": "Port Scan",
+    "confidence": 0.74,
+    "source_ip": "10.0.14.88",
+    "target_ip": "10.0.14.21",
+    "protocol": "TCP",
+    "severity": "medium",
+    "timestamp": "2026-08-01T06:44:03Z",
+    "blocked": false,
+    "device_id": "dev-006"
+  },
+  {
+    "id": "atk-5004",
+    "attack_type": "Brute Force",
+    "confidence": 0.88,
+    "source_ip": "203.0.113.9",
+    "target_ip": "10.0.14.7",
+    "protocol": "TCP",
+    "severity": "high",
+    "timestamp": "2026-08-01T05:11:57Z",
+    "blocked": true,
+    "device_id": "dev-005"
+  }
+]

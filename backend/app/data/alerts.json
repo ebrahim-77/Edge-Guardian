@@ -1,0 +1,42 @@
+[
+  {
+    "id": "alert-1001",
+    "title": "Quarantine triggered on Ventilator V-12",
+    "description": "Anomalous outbound traffic pattern exceeded the risk threshold; device was automatically isolated from the clinical VLAN.",
+    "severity": "critical",
+    "source_ip": "10.0.14.61",
+    "device_id": "dev-004",
+    "timestamp": "2026-08-01T09:15:48Z",
+    "acknowledged": false
+  },
+  {
+    "id": "alert-1002",
+    "title": "Repeated failed auth on MRI Console",
+    "description": "12 failed login attempts within 60 seconds from an internal host.",
+    "severity": "high",
+    "source_ip": "10.0.14.7",
+    "device_id": "dev-003",
+    "timestamp": "2026-08-01T08:52:31Z",
+    "acknowledged": false
+  },
+  {
+    "id": "alert-1003",
+    "title": "Legacy Glucose Analyzer offline",
+    "description": "Device has not responded to heartbeat polling for over 10 hours.",
+    "severity": "medium",
+    "source_ip": null,
+    "device_id": "dev-006",
+    "timestamp": "2026-07-31T22:05:00Z",
+    "acknowledged": true
+  },
+  {
+    "id": "alert-1004",
+    "title": "Unusual DNS volume",
+    "description": "Nurse Station PC generated a spike in DNS queries consistent with beaconing.",
+    "severity": "low",
+    "source_ip": "10.0.14.7",
+    "device_id": "dev-005",
+    "timestamp": "2026-08-01T07:19:12Z",
+    "acknowledged": true
+  }
+]
